@@ -12,7 +12,7 @@ Install `@google/gemini-cli` on your client machine (while you have internet acc
 npm install -g @google/gemini-cli
 ```
 
-In this repository (`d:\Projects\httprox`), build and optionally link `gemini-proxy` globally so you can run `gemini-proxy` directly instead of `node dist/src/cli.js`:
+In this repository, build and optionally link `gemini-proxy` globally so you can run `gemini-proxy` directly instead of `node dist/src/cli.js`:
 
 ```powershell
 npm install
