@@ -1,0 +1,25 @@
+{
+  "name": "gemini-proxy",
+  "version": "1.0.0",
+  "description": "TLS reverse proxy and masking gateway for Gemini CLI in isolated networks",
+  "type": "module",
+  "bin": {
+    "gemini-proxy": "./dist/src/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test dist/test/**/*.test.js",
+    "start": "node dist/src/cli.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "acme-client": "^5.4.0",
+    "undici": "^7.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
